@@ -136,17 +136,17 @@ If you like to change also the other three email templates, you have to create f
  * **changeemailinfo.html** and **changeemailinfo-*.html**
  * **lostpassword.html** and **lostpassword-*.html**
 
-You have to copy all your template files with the folder: ```registration-module/template/mail``` which you have to add to /etc/osiam or your the osiam-registration.properties file. You have to configure your container like mentioned above, we recommend to take the /etc/osiam folder.
+You have to copy all your template files with the folder: ```addon-self-administration/template/mail``` which you have to add to /etc/osiam or your the osiam-self-administration.properties file. You have to configure your container like mentioned above, we recommend to take the /etc/osiam folder.
 
 ### Template engine
 Thymeleaf provides a wide range of functionality, which is explained in the [documentation](http://www.thymeleaf.org/doc/html/Using-Thymeleaf.html). So we just explain a few things, so you can handle your own templates.
 
 Thymeleaf is a engine that render your java objects which referenced in your templates into readable text and also provide a wide range of logical functionality. You write standard HTML, but with some extensions of the thymeleaf engine. With thymeleaf you add th:* attributes to HTML elements and have access to the java object attributes by the ${object.attribute}-expression. This will just be rendered, if this expression is in an th:*-tag ([short introduction](http://www.thymeleaf.org/standarddialect5minutes.html) to the tags).
-To show you an example, we will have a look at the [userinfos template file](https://github.com/osiam/server/blob/5eab9fc54e2327b58f4a15673a79d66419bea511/registration-module/src/main/resources/registration-module/template/mail/userinfos-en.html) There we have access to the attributes of an object or in this example to the SCIM user object:
+To show you an example, we will have a look at the [userinfos template file](https://github.com/osiam/addon-self-administration/blob/server/src/main/resources/registration-module/template/mail/userinfos-en.html) There we have access to the attributes of an object or in this example to the SCIM user object:
 
 `<span id="greeting" th:remove="tag" th:text="${user.name} ? (${user.name.formatted}?: 'Sir or Madam') : 'Sir or Madam'"></span>`
 
-You have access to all attributes of the user which have a getter and also with an infinity depth of object graph (e.g. user.name.formatted). In the above example, the complex name object attribute of the SCIM user will be null checked and also the formatted attribute of the name with [elvis operator](http://www.thymeleaf.org/doc/html/Using-Thymeleaf.html#default-expressions-elvis-operator)
+You have access to all attributes of the user which have a getter and also with an infinity depth of object graph (e.g. (java)user.getName().getFormatted() >> (thymeleaf)user.name.formatted). In the above example, the complex name object attribute of the SCIM user will be null checked and also the formatted attribute of the name with [elvis operator](http://www.thymeleaf.org/doc/html/Using-Thymeleaf.html#default-expressions-elvis-operator)
 
 Actually we provide access in the template to the SCIM user, so all attributes of the user could be used to extract in your own template. You also could access the specific [link](https://github.com/osiam/server/wiki/OSIAM-Registration-Module#wiki-explanation) for the email e.g. osiam.mail.register.linkprefix which you can set in the osiam-registration.properties. Just add this thymeleaf magic in your template file:
 
