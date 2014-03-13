@@ -148,13 +148,13 @@ To show you an example, we will have a look at the [userinfos template file](htt
 
 You have access to all attributes of the user which have a getter and also with an infinity depth of object graph (e.g. (java)user.getName().getFormatted() >> (thymeleaf)user.name.formatted). In the above example, the complex name object attribute of the SCIM user will be null checked and also the formatted attribute of the name with [elvis operator](http://www.thymeleaf.org/doc/html/Using-Thymeleaf.html#default-expressions-elvis-operator)
 
-Actually we provide access in the template to the SCIM user, so all attributes of the user could be used to extract in your own template. You also could access the specific [link](https://github.com/osiam/server/wiki/OSIAM-Registration-Module#wiki-explanation) for the email e.g. osiam.mail.register.linkprefix which you can set in the osiam-registration.properties. Just add this thymeleaf magic in your template file:
+Actually we provide access in the template to the SCIM user, so all attributes of the user could be used to extract in your own template. You also could access the specific [link](https://github.com/osiam/addon-self-administration/wiki#wiki-explanation) for the email e.g. osiam.mail.register.linkprefix which you can set in the osiam-registration.properties. Just add this thymeleaf magic in your template file:
 
 `<a th:href="@{${registerlink}}" th:text="@{${registerlink}}"></a>`
 
 For the other mechanisms and their emails, you have access to the following links:
-* [activatelink](https://github.com/osiam/server/blob/develop/registration-module/src/main/resources/registration-module/template/mail/changeemail-default.html): Change email
-* [lostpasswordlink](https://github.com/osiam/server/blob/master/registration-module/src/main/resources/registration-module/template/mail/lostpassword-default.html): Password lost
+* [activatelink](https://github.com/osiam/addon-self-administration/blob/master/src/main/resources/addon-self-administration/template/mail/changeemail-default.html): Change email
+* [lostpasswordlink](https://github.com/osiam/addon-self-administration/blob/master/src/main/resources/addon-self-administration/template/mail/lostpassword-default-de.html): Password lost
 
 # Integration
 For the integration in your app you need to define a client side mechanism for calling the registration module's HTTP API and to receive the user requests. The user agent will not directly speak with the registration module.
