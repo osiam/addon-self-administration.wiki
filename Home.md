@@ -1,0 +1,1 @@
+Welcome to the addon-self-administration wiki!
