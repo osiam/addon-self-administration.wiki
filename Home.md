@@ -161,7 +161,7 @@ For the integration in your app you need to define a client side mechanism for c
 
 You need also to enhance the request with the authorization header and a valid access token before sending to the registration modules HTTP endpoint.
 
-The base URI for the module is: **http://HOST:PORT/osiam-registration-module**
+The base URI for the module is: **http://HOST:PORT/osiam-addon-self-administration**
 
 # The three self administration mechanisms
 
