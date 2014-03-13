@@ -127,8 +127,8 @@ For the three mechanisms mentioned below, we created default templates in englis
 The template file retrieving will be explained by the example of the registration email. First we check the classpath for template files resolved by the following order:
  * **registration-*.html**: Your registration email template with a specified language. You have to set the language code in the locale of the SCIM User Object and choose a standard language code (e.g. 'en') which is listed here: [Supported Locales](http://www.oracle.com/technetwork/java/javase/javase7locales-334809.html) e.g. registration-en.html
  * **registration.html**: Your registration email template which will be taken, if the locale of the user is not set or the file with the language code not found. Could be your default language template, so you have to care only about one language file.
- * **registration-default-de.html**: The default template provided by OSIAM in german, which shouldn't override by your own file, because we don't know which template file will be used, when the classpath will be merged. Please use the file names above!
- * **registration-default.html**: The default template provided by OSIAM in english, this file should also not override due to classpath merge issues.
+ * **registration-default-de.html**: The default template provided by OSIAM in german. Make sure you don't name your file like this since it can't be predicted which file will be taken from the container.
+ * **registration-default.html**: The default template provided by OSIAM in english, this file should also not be overriden.
 
 If you like to change also the other three email templates, you have to create files with the same concept mentioned above, but with the specific file name:
 
