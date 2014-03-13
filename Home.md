@@ -182,6 +182,7 @@ There are three HTTP endpoints:
         <th> URI </th>
         <th> HTTP-Method </th>
         <th> Access </th>
+        <th> Params </th>
         <th> Email Template File Names </th>
         <th> Description </th>
     </tr>
@@ -190,6 +191,7 @@ There are three HTTP endpoints:
         <td> GET </td>
         <td> no access token needed </td>
         <td> - </td>
+        <td> - </td>
         <td> Will provide a HTML form with the required fields for registration including validation.
          The request will be submitted to the URL configured in the 'osiam.html.register.url' parameter. </td>
     </tr>
@@ -197,6 +199,7 @@ There are three HTTP endpoints:
         <td> /register/create </td>
         <td> POST </td>
         <td> access token in the Authorization header as HTTP Bearer authorization </td>
+        <td> - </td>
         <td> registration-*.html, registration.html, registration-default-*.html, registration-default.html </td>
         <td> Will create the user with activation token and will send you the HTTP status code as response.
          The user will be disabled until email confirmation and he is not able to login yet.
@@ -205,8 +208,8 @@ There are three HTTP endpoints:
     <tr>
         <td> /register/activate </td>
         <td> POST </td>
-        <td> access token in the Authorization header as HTTP Bearer authorization.
-         Parameters: 'userId' and 'activationToken' from the email's confirmation link. </td>
+        <td> access token in the Authorization header as HTTP Bearer authorization.</td>
+        <td> 'userId', 'activationToken' from the email's confirmation link. </td>
         <td> - </td>
         <td> The activation token will be validated and the user will be enabled for login if the validation was successful.
          You get the HTTP status code as response. </td>
@@ -227,6 +230,7 @@ There are three HTTP endpoint:
         <th> URI </th>
         <th> HTTP-Method </th>
         <th> Access </th>
+        <th> Params </th>
         <th> Email Template File Names </th>
         <th> Description </th>
     </tr>
@@ -234,15 +238,16 @@ There are three HTTP endpoint:
         <td> /password/lostForm </td>
         <td> GET </td>
         <td> no access token needed </td>
+        <td> 'oneTimePassword', 'userId' </td>
         <td> - </td>
         <td> Will provide a HTML form with the required fields for change password including validation.
          The request will be submitted to the URL configured in the 'osiam.html.password.url' parameter. </td>
     </tr>
     <tr>
-        <td> /password/lost </td>
+        <td> /password/lost/{userId} </td>
         <td> POST </td>
-        <td> access token in the Authorization header as HTTP Bearer authorization
-         Parameters: 'userId' for whom the password should be changed. </td>
+        <td> access token in the Authorization header as HTTP Bearer authorization</td>
+        <td> - </td>
         <td> lostpassword-*.html, lostpassword.html, lostpassword-default-*.html, lostpassword-default.html </td>
         <td> This will generate a one time password an sending the user an email with a confirmation link
          pointing to the 'osiam.mail.passwordlost.linkprefix' config parameter including his one time password.
@@ -251,8 +256,8 @@ There are three HTTP endpoint:
     <tr>
         <td> /password/change </td>
         <td> POST </td>
-        <td> access token in the Authorization header as HTTP Bearer authorization
-         Parameters: 'userId', 'oneTimePassword' and 'newPassword' </td>
+        <td> access token in the Authorization header as HTTP Bearer authorization</td>
+        <td> 'oneTimePassword', 'newPassword' </td>
         <td> - </td>
         <td> This will validate the one time password and save the new password if the validation will be successful.
           The response will be the HTTP status code and the previously updated user if successful. </td>
@@ -278,6 +283,7 @@ There are three HTTP endpoints:
      <th> URI </th>
      <th> HTTP-Method </th>
      <th> Access </th>
+     <th> Params </th>
      <th> Email Template File Names </th>
      <th> Description </th>
  </tr>
@@ -286,14 +292,15 @@ There are three HTTP endpoints:
      <td> GET </td>
      <td> no access token needed </td>
      <td> - </td>
+     <td> - </td>
      <td> Will provide a HTML form with the required fields for change e-mail including validation.
       The request will be submitted to the URL configured in the 'osiam.web.email.url' parameter. </td>
  </tr>
  <tr>
      <td> /email/change </td>
      <td> POST </td>
-     <td> access token in the Authorization header as HTTP Bearer authorization
-      Parameters: 'newEmailValue' the new user's e-mail address. </td>
+     <td> access token in the Authorization header as HTTP Bearer authorization</td>
+     <td> 'newEmailValue' the new user's e-mail address. </td>
      <td> changeemail-*.html, changeemail.html, changeemail-default-*.html, changeemail-default.html </td>
      <td> This will generate a confirmation token an sending the user an email with a confirmation link
       pointing to the 'osiam.web.emailchange.linkprefix' config parameter including the confirmation token.
@@ -302,8 +309,8 @@ There are three HTTP endpoints:
  <tr>
      <td> /email/confirm </td>
      <td> POST </td>
-     <td> access token in the Authorization header as HTTP Bearer authorization
-      Parameters: 'userId', 'confirmToken' </td>
+     <td> access token in the Authorization header as HTTP Bearer authorization</td>
+     <td> 'userId', 'confirmToken' </td>
      <td> changeemailinfo-*.html, changeemailinfo.html, changeemailinfo-default-*.html, changeemailinfo-default.html </td>
      <td> This will validate the confirmToken and save the new e-mail if the validation will be successful.
        The response will be the HTTP status code and the previously updated user if successful. </td>
