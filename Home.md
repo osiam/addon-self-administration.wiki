@@ -11,4 +11,5 @@ The functionality consists of three parts which will be:
 
 * [Deployment](https://github.com/osiam/addon-self-administration/wiki/deployment)
 * [Configuration](https://github.com/osiam/addon-self-administration/wiki/Configuration)
+* [Database setup] (https://github.com/osiam/addon-self-administration/wiki/databse_setup)
 
