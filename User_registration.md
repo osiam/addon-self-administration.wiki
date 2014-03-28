@@ -124,6 +124,8 @@ The String fields email, password and nickName will be shown. The field userName
 
 Since you can configure the shown fields in the webbrowser with this property you don't have to delete the fields in the index.html page.
 
+If you don't have 'confirmPassword' as part of the configuration the user only has to type in his passwort once to register.
+
 ####org.osiam.html.form.extensions
 
 I you wan't to show own extension fields in the self administration you have to do 3 things (besides from [registering](https://github.com/osiam/server/wiki/detailed_reference_installation#configuring-scim-extension) them in the database)
@@ -173,3 +175,43 @@ registration.urn\:client\:extension.gender=gender
 ```
 
 Attention! Like you see we have an : in our extension. To be able to still put it into the local file we have to escape these.
+
+# Default Files
+
+With the addon-self-administration also the folder addon-self-administration will be delivered. Please put this folder at the place where you have your osiam-self-administration.properties file.
+
+The folder contains the following subfolders and files.
+
+**addon-self-administration/locale/registration.properties**
+
+This files contains all placeholders for the html pages. If you wan't to translate the selfadministration to your own language please copy this file and rename it to your locale. An german example (registration_de_DE.properties) is also placed in this folder.
+
+**addon-self-administration/resources/css/bootstrap.min.css**
+
+default css file from bootstrap. You don't have to change it.
+
+**addon-self-administration/resources/css/style.css**
+
+Holds the styles of different html elements from the html pages.
+
+**addon-self-administration/templates/web/registration.html**
+
+This is the main html page. All standard user fields are already part of this file an can be switched on and of by configuration of the parameters [org.osiam.html.form.fields](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformfields).
+
+Also your own extension fields can easily be added descripted at [org.osiam.html.form.extensions](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformextensions)
+
+**addon-self-administration/templates/web/registrationSuccess.html**
+
+This page will be called after the User has been successfully registered himself and after a registration mail was sent to the user.
+
+**addon-self-administration/templates/web/activationSuccess.html**
+
+This page will be called after the User clicked successfully on the activation link send to him by mail after registration 
+
+**addon-self-administration/templates/web/self_administration_error.html**
+
+This page will be called if an internal error happens.
+
+**addon-self-administration/templates/web/htmlfields.html**
+
+In normal cases you don't have to change this html page. It is used from the registration.html to create all default and extension input fields dynamically.
