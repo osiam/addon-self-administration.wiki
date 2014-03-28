@@ -24,13 +24,11 @@ with content based on this [example](https://github.com/osiam/addon-self-adminis
 
 ### Configuration values
 
-#### Explanation
-
-**org.osiam.mail.from**
+####org.osiam.mail.from
 
 The sender address from where the emails will be send to the user.
 
-**org.osiam.mail.*.linkprefix**
+####org.osiam.mail.*.linkprefix####
 (*register, *changeemail, *lostpassword)
 
 The controller action URL on the client side where the link will point to.
@@ -42,17 +40,17 @@ Here some examples:
  * http://localhost:1234/client/action?
  * http://localhost:1234/client/action?someParameter=value&
 
-**org.osiam.html.*.url**
+####org.osiam.html.*.url
 (*register, *changeemail, *lostpassword)
 
 The controller action URL on the client side where the call arrives, submitted by the HTML from.
 This must be a URL on client side and should not point directly to the osiam registration module due to security issues.
 
-**org.osiam.scim.extension.urn**
+####org.osiam.scim.extension.urn
 
 The urn which should used e.g. urn:scim:schemas:osiam:1.0:Registration
 
-**org.osiam.scim.extension.field.***
+####org.osiam.scim.extension.field.*
 
 The name of the extension field for the specific field.
 * *activationtoken
@@ -60,7 +58,7 @@ The name of the extension field for the specific field.
 * *emailconfirmtoken
 * *tempemail: This extension field used for temporally save the new email until this email is confirmed
 
-**org.osiam.mail.server.***
+####org.osiam.mail.server.*
 * *.smtp.port=25
 * *.host.name=http://www.example.org
 * *.username
@@ -69,34 +67,34 @@ The name of the extension field for the specific field.
 * *.smtp.auth=true
 * *.transport.protocol=smtp
 
-**org.osiam.auth.client.id**
+####org.osiam.auth.client.id
 
 The id of the self administration client.
 
 For the standard example installation it will 'example-client'
 
-**org.osiam.auth.client.secret**
+####org.osiam.auth.client.secret
 
 The secret of the self administration client:
 
 For the standard example installation it will 'secret'
 
-**org.osiam.auth.client.scope**
+####org.osiam.auth.client.scope
 
 The needed scopes of the self administration client:
 
 For the standard example installation you can put in 'GET,POST,PUT,PATCH,DELETE'
 
-**org.osiam.html.form.usernameEqualsEmail**
+####org.osiam.html.form.usernameEqualsEmail
 
 Configures if the email address of the user is taken as username or if he can type in a separate user name.
 The value can be true of false. The default value is true.
 
-**org.osiam.html.form.password.length**
+####org.osiam.html.form.password.length
 
 Describes the min length of the password of the user. The default is 8.
 
-**org.osiam.html.form.fields**
+####org.osiam.html.form.fields
 
 To be sure that only fields of an User will be saved in the database the wanted fields can be configured here.
 
@@ -144,7 +142,7 @@ The String fields email, password and nickName will be shown. The field userName
 
 Since you can configure the shown fields in the webbrowser with this property you don't have to delete the fields in the index.html page.
 
-**org.osiam.html.form.extensions**
+####org.osiam.html.form.extensions
 
 I you wan't to show own extension fields in the self administration you have to do 3 things (besides from [registering](https://github.com/osiam/server/wiki/detailed_reference_installation#configuring-scim-extension) them in the database)
 
