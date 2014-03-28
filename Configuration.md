@@ -69,7 +69,7 @@ The name of the extension field for the specific field.
 * *.smtp.auth=true
 * *.transport.protocol=smtp
 
-**org.osiam.auth.client.id=**
+**org.osiam.auth.client.id**
 
 The id of the self administration client.
 
@@ -81,22 +81,22 @@ The secret of the self administration client:
 
 For the standard example installation it will 'secret'
 
-**org.osiam.auth.client.scope=**
+**org.osiam.auth.client.scope**
 
 The needed scopes of the self administration client:
 
 For the standard example installation you can put in 'GET,POST,PUT,PATCH,DELETE'
 
-**org.osiam.html.form.usernameEqualsEmail=**
+**org.osiam.html.form.usernameEqualsEmail**
 
 Configures if the email address of the user is taken as username or if he can type in a separate user name.
 The value can be true of false. The default value is true.
 
-**org.osiam.html.form.password.length=**
+**org.osiam.html.form.password.length**
 
 Describes the min length of the password of the user. The default is 8.
 
-**org.osiam.html.form.fields=**
+**org.osiam.html.form.fields**
 
 To be sure that only fields of an User will be saved in the database the wanted fields can be configured here.
 
@@ -134,5 +134,58 @@ org.osiam.html.form.fields=formattedName\
 ,postalCode\
 ,country
 
-You can also use your own extension fields in the self administration.
-org.osiam.html.form.fields=extensions['urn:client:extension'].fields['age']
+So for example if your configuration looks like this:
+
+org.osiam.html.form.fields=nickName
+
+The String fields email, password and nickName will be shown. The field userName will not be shown this the default value of org.osiam.html.form.usernameEqualsEmail is true and so the email will be taken as userName.
+
+Since you can configure the shown fields in the webbrowser with this property you don't have to delete the fields in the index.html page.
+
+**org.osiam.html.form.extensions**
+
+I you wan't to show own extension fields in the self administration you have to do 3 things (besides from registering them in the database)
+
+First you have to add them to the register.html file
+
+To make this as easy as possible we have added a profile in the htmlfield.html file.
+Like this you can add the extension field in a similar way like a standard field.
+
+ <div th:replace="htmlfield :: extensioninput('<urn>', '<field>', '<type>', <required>)"></div>
+
+Second to have to register the extension in the osiam-self-administration.properties file by adding them to the field org.osiam.html.form.extensions like the following
+
+ extensions['<urn>'].fields['<field>']
+
+third you have to add the placeholder in the language files. like the following
+registration.<urn>.<field>=<placeholder>
+
+Example:
+
+We have the extension: urn:client:extension
+
+This extension has the fields age and gender
+
+We wan't to add these fields under the country field in the registration.html file.
+
+```
+<div th:replace="htmlfield :: input('country', 'text', false)"></div>
+<div th:replace="htmlfield :: extensioninput('urn:client:extension', 'age', 'text', false)"></div>
+<div th:replace="htmlfield :: extensioninput('urn:client:extension', 'gender', 'text', false)"></div>
+```
+
+No we register them in the osiam-self-administration.properties file
+
+```
+org.osiam.html.form.extensions=extensions['urn:client:extension'].fields['age']\
+,extensions['urn:client:extension'].fields['gender']
+```
+
+At last we put the placeholder in the locale/registration.properties file
+
+```
+registration.urn\:client\:extension.age=age
+registration.urn\:client\:extension.gender=gender
+```
+
+Attention! Like you see we have an : in our extension. To be able to still put it into the local file we have to escape these.
