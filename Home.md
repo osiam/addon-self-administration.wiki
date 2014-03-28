@@ -9,13 +9,6 @@ This addon for the [OSIAM server](https://github.com/osiam/server/wiki) contains
 * [Password change](https://github.com/osiam/addon-self-administration/wiki/Password_change)
 * [change of primary email adress](https://github.com/osiam/addon-self-administration/wiki/Configuration)
 
-## Deployment into the application server
-To deploy the addon-self-administration into Tomcat server the downloaded .war files need to be renamed and moved into Tomcat's webapp directory:
-
-`$ sudo mv osiam-auth-server-<VERSION>.war /var/lib/tomcat7/webapps/osiam-auth-server.war`
-
-For further information on Tomcat's configuration and how to add the /etc/osiam folder to the classpath, [read this section](https://github.com/osiam/server/wiki/detailed_reference_installation#wiki-deployment-into-the-application-server):
-
 ## Email templating
 We integrated [thymeleaf](http://www.thymeleaf.org) template engine for
 creating email templates. Thymeleaf has a great integration with the actual version 4.0 of the Spring Framework which we use.
