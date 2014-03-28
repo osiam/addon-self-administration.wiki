@@ -204,6 +204,7 @@ No we register them in the osiam-self-administration.properties file
 
 ```
 org.osiam.html.form.extensions=extensions['urn:client:extension'].fields['age']\
+
 ,extensions['urn:client:extension'].fields['gender']
 ```
 
