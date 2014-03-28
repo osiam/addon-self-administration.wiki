@@ -9,7 +9,7 @@ This addon for the [OSIAM server](https://github.com/osiam/server/wiki) contains
 * [Integration](https://github.com/osiam/addon-self-administration/wiki/Integration)
 * [User Registration](https://github.com/osiam/addon-self-administration/wiki/User_registration)
 * [Password change](https://github.com/osiam/addon-self-administration/wiki/Password_change)
-* [change of primary email adress](https://github.com/osiam/addon-self-administration/wiki/Configuration)
+* [change of primary email adress](https://github.com/osiam/addon-self-administration/wiki/email_change)
 
 # The three self administration mechanisms
 
