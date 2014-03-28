@@ -14,7 +14,6 @@ There are three HTTP endpoints:
     <tr>
         <th> URI </th>
         <th> HTTP-Method </th>
-        <th> Access </th>
         <th> Params </th>
         <th> Email Template File Names </th>
         <th> Description </th>
@@ -23,15 +22,13 @@ There are three HTTP endpoints:
         <td> /registration </td>
         <td> GET </td>
         <td> - </td>
-        <td> - </td>
-        <td> - </td>
+         <td> - </td>
         <td> Will provide a HTML form with the required fields for registration including validation.
          The request will be submitted to the URL configured in the 'osiam.html.register.url' parameter. </td>
     </tr>
     <tr>
         <td> /registration </td>
         <td> POST </td>
-        <td> - </td>
         <td> - </td>
         <td> registration-*.html, registration.html, registration-default-*.html, registration-default.html </td>
         <td> Will create the user with activation token. After the User is created he will be send to the  
@@ -42,7 +39,6 @@ There are three HTTP endpoints:
     <tr>
         <td> /registration/activation </td>
         <td> GET </td>
-        <td> - </td>
         <td> 'userId', 'activationToken' from the email's confirmation link. </td>
         <td> - </td>
         <td> The activation token will be validated and the user will be enabled for login if the validation 
