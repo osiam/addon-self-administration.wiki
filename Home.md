@@ -11,14 +11,6 @@ This addon for the [OSIAM server](https://github.com/osiam/server/wiki) contains
 * [Password change](https://github.com/osiam/addon-self-administration/wiki/Password_change)
 * [change of primary email adress](https://github.com/osiam/addon-self-administration/wiki/Configuration)
 
-
-# Integration
-For the integration in your app you need to define a client side mechanism for calling the registration module's HTTP API and to receive the user requests. The user agent will not directly speak with the registration module.
-
-You need also to enhance the request with the authorization header and a valid access token before sending to the registration modules HTTP endpoint.
-
-The base URI for the module is: **http://HOST:PORT/osiam-addon-self-administration**
-
 # The three self administration mechanisms
 
 # User registration
