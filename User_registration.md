@@ -6,6 +6,7 @@
     - [org.osiam.html.form.password.length](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformpasswordlength)
     - [org.osiam.html.form.fields](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformfields)
     - [org.osiam.html.form.extensions](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformextensions)
+    - [Default Files](https://github.com/osiam/addon-self-administration/wiki/User_registration#default-files)
 
 # User registration
 The registration will be done via a double opt in mechanism.
