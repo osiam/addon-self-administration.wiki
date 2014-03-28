@@ -23,3 +23,10 @@ and the OSIAM sources
 and unpack the sources
 
 `$ unzip osiam-registration-module-<VERSION>-sources.jar`
+
+## Deployment into the application server
+To deploy the addon-self-administration into Tomcat server the downloaded .war files need to be renamed and moved into Tomcat's webapp directory:
+
+`$ sudo mv osiam-auth-server-<VERSION>.war /var/lib/tomcat7/webapps/osiam-auth-server.war`
+
+For further information on Tomcat's configuration and how to add the /etc/osiam folder to the classpath, [read this section](https://github.com/osiam/server/wiki/detailed_reference_installation#wiki-deployment-into-the-application-server):
