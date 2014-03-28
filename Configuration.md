@@ -109,29 +109,53 @@ If you are using the standard registration.html template these fields also confi
 A list of all possible fields is:
 
 org.osiam.html.form.fields=formattedName\
+
 ,familyName\
+
 ,givenName\
+
 ,middleName\
+
 ,givenName\
+
 ,honorificPrefix\
+
 ,honorificSuffix\
+
 ,displayName\
+
 ,nickName\
+
 ,profileUrl\
+
 ,title\
+
 ,preferredLanguage\
+
 ,locale\
+
 ,timezone\
+
 ,confirmPassword\
+
 ,email\
+
 ,phoneNumber\
+
 ,im\
+
 ,photo\
+
 ,formattedAddress\
+
 ,streetAddress\
+
 ,locality\
+
 ,region\
+
 ,postalCode\
+
 ,country
 
 So for example if your configuration looks like this:
