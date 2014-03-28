@@ -146,7 +146,7 @@ Since you can configure the shown fields in the webbrowser with this property yo
 
 **org.osiam.html.form.extensions**
 
-I you wan't to show own extension fields in the self administration you have to do 3 things (besides from registering them in the database)
+I you wan't to show own extension fields in the self administration you have to do 3 things (besides from [registering](https://github.com/osiam/server/wiki/detailed_reference_installation#configuring-scim-extension) them in the database)
 
 First you have to add them to the register.html file
 
