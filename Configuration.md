@@ -106,57 +106,35 @@ The email and the password are always part of the selfadministration. If the val
  
 If you are using the standard registration.html template these fields also configure which fields will be shown in the web browser.
 
-A list of all possible fields is:
+A list of all possible fields are:
 
+```
 org.osiam.html.form.fields=formattedName\
-
 ,familyName\
-
 ,givenName\
-
 ,middleName\
-
 ,givenName\
-
 ,honorificPrefix\
-
 ,honorificSuffix\
-
 ,displayName\
-
 ,nickName\
-
 ,profileUrl\
-
 ,title\
-
 ,preferredLanguage\
-
 ,locale\
-
 ,timezone\
-
 ,confirmPassword\
-
 ,email\
-
 ,phoneNumber\
-
 ,im\
-
 ,photo\
-
 ,formattedAddress\
-
 ,streetAddress\
-
 ,locality\
-
 ,region\
-
 ,postalCode\
-
 ,country
+```
 
 So for example if your configuration looks like this:
 
@@ -204,7 +182,6 @@ No we register them in the osiam-self-administration.properties file
 
 ```
 org.osiam.html.form.extensions=extensions['urn:client:extension'].fields['age']\
-
 ,extensions['urn:client:extension'].fields['gender']
 ```
 
