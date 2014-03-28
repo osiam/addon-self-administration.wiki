@@ -2,6 +2,19 @@
 - [Configuring OSIAM](https://github.com/osiam/addon-self-administration/wiki/Configuration#configuring-osiam)
  - [Configuration values](https://github.com/osiam/addon-self-administration/wiki/Configuration#configuration-values)
     - [org.osiam.mail.from](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiammailfrom)
+    - [org.osiam.mail.*.linkprefix](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiammaillinkprefix)
+    - [org.osiam.html.*.url](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiamhtmlurl)
+    - [org.osiam.scim.extension.urn](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiamscimextensionurn)
+    - [org.osiam.scim.extension.field.*](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiamscimextensionfield)
+    - [org.osiam.mail.server.*](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiammailserver)
+    - [org.osiam.auth.client.id](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiamauthclientid)
+    - [org.osiam.auth.client.secret](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiamauthclientsecret)
+    - [org.osiam.auth.client.scope](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiamauthclientscope)
+    - [org.osiam.html.form.usernameEqualsEmail](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiamhtmlformusernameequalsemail)
+    - [org.osiam.html.form.password.length](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiamhtmlformpasswordlength)
+    - [org.osiam.html.form.fields](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiamhtmlformfields)
+    - [org.osiam.html.form.extensions](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiamhtmlformextensions)
+
 ## Database setup
 
 For the registration you need to add some extension fields into the database otherwise it will not work.
