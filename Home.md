@@ -3,11 +3,11 @@ At the Moment the add on self administration is not ready to be deployed and to 
 This addon for the [OSIAM server](https://github.com/osiam/server/wiki) contains the OSIAM self adminsitration functionality.
 
 
-* [Deployment](https://github.com/osiam/addon-self-administration/wiki/deployment)
-* [Configuration](https://github.com/osiam/addon-self-administration/wiki/configuration)
-* [User Registration](https://github.com/osiam/addon-self-administration/wiki/user_registration)
-* [Password change](https://github.com/osiam/addon-self-administration/wiki/password_change)
-* [change of primary email adress](https://github.com/osiam/addon-self-administration/wiki/configuration)
+* [Deployment](https://github.com/osiam/addon-self-administration/wiki/Deployment)
+* [Configuration](https://github.com/osiam/addon-self-administration/wiki/Configuration)
+* [User Registration](https://github.com/osiam/addon-self-administration/wiki/User_registration)
+* [Password change](https://github.com/osiam/addon-self-administration/wiki/Password_change)
+* [change of primary email adress](https://github.com/osiam/addon-self-administration/wiki/Configuration)
 
 The functionality consists of three parts:
 
