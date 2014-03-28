@@ -10,6 +10,10 @@
     - [org.osiam.auth.client.id](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiamauthclientid)
     - [org.osiam.auth.client.secret](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiamauthclientsecret)
     - [org.osiam.auth.client.scope](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiamauthclientscope)
+    - [org.osiam.html.form.usernameEqualsEmail](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformusernameequalsemail)
+    - [org.osiam.html.form.password.length](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformpasswordlength)
+    - [org.osiam.html.form.fields](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformfields)
+    - [org.osiam.html.form.extensions](https://github.com/osiam/addon-self-administration
     
 ## Database setup
 
