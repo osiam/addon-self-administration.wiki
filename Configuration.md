@@ -140,7 +140,7 @@ So for example if your configuration looks like this:
 
 org.osiam.html.form.fields=nickName
 
-The String fields email, password and nickName will be shown. The field userName will not be shown this the default value of org.osiam.html.form.usernameEqualsEmail is true and so the email will be taken as userName.
+The String fields email, password and nickName will be shown. The field userName will not be shown becauce the default value of org.osiam.html.form.usernameEqualsEmail is true and so the email will be taken as userName.
 
 Since you can configure the shown fields in the webbrowser with this property you don't have to delete the fields in the index.html page.
 
