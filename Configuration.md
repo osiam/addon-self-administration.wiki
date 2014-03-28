@@ -13,7 +13,7 @@
     - [org.osiam.html.form.usernameEqualsEmail](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformusernameequalsemail)
     - [org.osiam.html.form.password.length](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformpasswordlength)
     - [org.osiam.html.form.fields](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformfields)
-    - [org.osiam.html.form.extensions](https://github.com/osiam/addon-self-administration
+    - [org.osiam.html.form.extensions](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformextensions)
     
 ## Database setup
 
