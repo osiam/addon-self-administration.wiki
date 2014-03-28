@@ -211,7 +211,7 @@ This page will be called after the User clicked successfully on the activation l
 
 **addon-self-administration/templates/web/self_administration_error.html**
 
-This page will be called if an internal error happens.
+This page will be called if an internal error happens. If your Log Level is INFO or lower also the exact error message will be written here. This will probably help you to be able to find any problems in an easier way. 
 
 **addon-self-administration/templates/web/htmlfields.html**
 
