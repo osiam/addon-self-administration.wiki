@@ -1,8 +1,11 @@
-- [User registration]()
-    - [org.osiam.html.form.usernameEqualsEmail](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiamhtmlformusernameequalsemail)
-    - [org.osiam.html.form.password.length](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiamhtmlformpasswordlength)
-    - [org.osiam.html.form.fields](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiamhtmlformfields)
-    - [org.osiam.html.form.extensions](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiamhtmlformextensions)
+- [User registration](https://github.com/osiam/addon-self-administration/wiki/User_registration#user-registration)
+-[HTTP endpoints](https://github.com/osiam/addon-self-administration/wiki/User_registration#http-endpoints)
+-[Configuration](https://github.com/osiam/addon-self-administration/wiki/User_registration#configuration)
+ -[Configuration values](https://github.com/osiam/addon-self-administration/wiki/User_registration#configuration-values)
+    - [org.osiam.html.form.usernameEqualsEmail](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformusernameequalsemail)
+    - [org.osiam.html.form.password.length](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformpasswordlength)
+    - [org.osiam.html.form.fields](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformfields)
+    - [org.osiam.html.form.extensions](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformextensions)
 
 # User registration
 The registration will be done via a double opt in mechanism.
@@ -55,8 +58,6 @@ After this the user will be activated by the addon-self-administration. This wil
 </table>
 
 ## Configuration
-
-## Configuring OSIAM
 
 For the user registration you need to configure some variables in the file 
 
