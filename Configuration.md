@@ -1,5 +1,5 @@
 - [Database setup](https://github.com/osiam/addon-self-administration/wiki/Configuration#database-setup)
-- [Configuring OSIAM](https://github.com/osiam/addon-self-administration/wiki/Configuration#configuring-osiam}
+- [Configuring OSIAM](https://github.com/osiam/addon-self-administration/wiki/Configuration#configuring-osiam)
  - [Configuration values](https://github.com/osiam/addon-self-administration/wiki/Configuration#configuration-values)
     - [org.osiam.mail.from](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiammailfrom)
 ## Database setup
