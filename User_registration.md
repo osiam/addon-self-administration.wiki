@@ -16,6 +16,7 @@ There are three HTTP endpoints:
         <th> HTTP-Method </th>
         <th> Params </th>
         <th> Email Template File Names </th>
+        <th> Shown page on success </th>
         <th> Description </th>
     </tr>
     <tr>
@@ -23,26 +24,27 @@ There are three HTTP endpoints:
         <td> GET </td>
         <td> - </td>
          <td> - </td>
-        <td> Will provide a HTML form with the required fields for registration including validation.
-         The request will be submitted to the URL configured in the 'osiam.html.register.url' parameter. </td>
+         <td> registration.html </td>
+        <td> Will provide a HTML form with the required fields for registration including validation. </td>
     </tr>
     <tr>
         <td> /registration </td>
         <td> POST </td>
         <td> - </td>
         <td> registration-*.html, registration.html, registration-default-*.html, registration-default.html </td>
-        <td> Will create the user with activation token. After the User is created he will be send to the  
-         registrationSuccess.html page. The user will be disabled until email confirmation and he is not able 
-         to login yet. Also a email will be send to the user with the link pointing to the  
-        'osiam.mail.register.linkprefix' config parameter</td>
+         <td> registrationSuccess.html </td>
+        <td> Will create the user with activation token. The user will be disabled until email confirmation  
+        and he is not able to login yet. Also a email will be send to the user with the link pointing back to 
+        the selfadministration</td>
     </tr>
     <tr>
         <td> /registration/activation </td>
         <td> GET </td>
         <td> 'userId', 'activationToken' from the email's confirmation link. </td>
         <td> - </td>
+         <td> activationSuccess.html </td>
         <td> The activation token will be validated and the user will be enabled for login if the validation 
-         was successful. After the User is activated he will be send to the activationSuccess.html page.
+         was successful.
  </td>
     </tr>
 </table>
