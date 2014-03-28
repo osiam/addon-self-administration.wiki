@@ -68,3 +68,71 @@ The name of the extension field for the specific field.
 * *.smtp.starttls.enable=true
 * *.smtp.auth=true
 * *.transport.protocol=smtp
+
+**org.osiam.auth.client.id=**
+
+The id of the self administration client.
+
+For the standard example installation it will 'example-client'
+
+**org.osiam.auth.client.secret**
+
+The secret of the self administration client:
+
+For the standard example installation it will 'secret'
+
+**org.osiam.auth.client.scope=**
+
+The needed scopes of the self administration client:
+
+For the standard example installation you can put in 'GET,POST,PUT,PATCH,DELETE'
+
+**org.osiam.html.form.usernameEqualsEmail=**
+
+Configures if the email address of the user is taken as username or if he can type in a separate user name.
+The value can be true of false. The default value is true.
+
+**org.osiam.html.form.password.length=**
+
+Describes the min length of the password of the user. The default is 8.
+
+**org.osiam.html.form.fields=**
+
+To be sure that only fields of an User will be saved in the database the wanted fields can be configured here.
+
+There are some standard fields that don't need (and can't) be configured.
+
+The email and the password are always part of the selfadministration. If the value org.osiam.html.form.usernameEqualsEmail is set to false the username is also part of the selfadministration.
+ 
+If you are using the standard registration.html template these fields also configure which fields will be shown in the web browser.
+
+A list of all possible fields is:
+
+org.osiam.html.form.fields=formattedName\
+,familyName\
+,givenName\
+,middleName\
+,givenName\
+,honorificPrefix\
+,honorificSuffix\
+,displayName\
+,nickName\
+,profileUrl\
+,title\
+,preferredLanguage\
+,locale\
+,timezone\
+,confirmPassword\
+,email\
+,phoneNumber\
+,im\
+,photo\
+,formattedAddress\
+,streetAddress\
+,locality\
+,region\
+,postalCode\
+,country
+
+You can also use your own extension fields in the self administration.
+org.osiam.html.form.fields=extensions['urn:client:extension'].fields['age']
