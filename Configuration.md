@@ -151,7 +151,9 @@ First you have to add them to the register.html file
 To make this as easy as possible we have added a profile in the htmlfield.html file.
 Like this you can add the extension field in a similar way like a standard field.
 
+```
  <div th:replace="htmlfield :: extensioninput('<urn>', '<field>', '<type>', <required>)"></div>
+```
 
 Second to have to register the extension in the osiam-self-administration.properties file by adding them to the field org.osiam.html.form.extensions like the following
 
