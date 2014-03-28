@@ -9,22 +9,6 @@ This addon for the [OSIAM server](https://github.com/osiam/server/wiki) contains
 * [Password change](https://github.com/osiam/addon-self-administration/wiki/Password_change)
 * [change of primary email adress](https://github.com/osiam/addon-self-administration/wiki/Configuration)
 
-## Database setup
-
-For the registration you need to add some extension fields into the database otherwise it will not work.
-
-The extension is configured with it's own namespace and will not conflict user defined extensions.
-
-Start the database commandline:
-
-`$ sudo -u postgres psql`
-
-Now insert it as user osiam by calling
-
-`$ psql -f ./sql/registration_extension.sql -U osiam`
-
-while being in the directory where you unpacked the sources.
-
 ## Deployment into the application server
 To deploy the addon-self-administration into Tomcat server the downloaded .war files need to be renamed and moved into Tomcat's webapp directory:
 
