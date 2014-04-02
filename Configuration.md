@@ -100,6 +100,6 @@ For the standard example installation it is 'secret'
 
 The needed scopes of the self administration client:
 For the standard example installation you can put in 'GET,POST,PUT,PATCH,DELETE'
--> Actually the scopes are just granulated as the known HTTP-Methods and 
+-> Actually the scopes are just granulated as the known HTTP-Methods and effective for all resources<br />
 More information on scopes which are configured in the OSIAM server, please click [here](https://github.com/osiam/server/wiki/api_documentation#scopes)
 
