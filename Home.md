@@ -1,6 +1,6 @@
-At the Moment the add on self administration is not ready to be deployed and to be used as single project. If you like to use the self administration anyway please use earlier version integrated in the OSIAM server. The needed information can be found at https://github.com/osiam/server/wiki/OSIAM-Registration-Module-until-version-0.17.1
+The add-on self administration is not ready to be deployed and used as a single project. If you like to use the self administration anyway, please use a earlier version integrated as the registration module in the OSIAM server. The needed information can be found at https://github.com/osiam/server/wiki/OSIAM-Registration-Module-until-version-0.17.1
 
-This addon for the [OSIAM server](https://github.com/osiam/server/wiki) contains the OSIAM self adminsitration functionality.
+This add-on for the [OSIAM server](https://github.com/osiam/server/wiki) contains the three administration mechanisms mentioned [below](https://github.com/osiam/addon-self-administration/wiki#the-three-self-administration-mechanisms).
 
 # First steps
 
