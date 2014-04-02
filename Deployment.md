@@ -1,5 +1,5 @@
 ## Preconditions
-This module needs a pre-installed mail server on the current System. The configuration is up to the operator, apart from the important parts for this module. These are the SMTP-port and the hostname. More information on the configuration in the following chapters.
+This add-on needs a pre-installed mail server on your system. The configuration is up to the operator, apart from the important parts for this add-on. These are the SMTP-port and the hostname. More information on the configuration in the following chapters.
 
 ## The operating system
 
@@ -25,7 +25,7 @@ and unpack the sources
 `$ unzip osiam-registration-module-<VERSION>-sources.jar`
 
 ## Deployment into the application server
-To deploy the addon-self-administration into Tomcat server the downloaded .war files need to be renamed and moved into Tomcat's webapp directory:
+To deploy the addon-self-administration into your Tomcat the downloaded .war files need to be renamed and moved into Tomcat's webapp directory:
 
 `$ sudo mv osiam-auth-server-<VERSION>.war /var/lib/tomcat7/webapps/osiam-auth-server.war`
 
