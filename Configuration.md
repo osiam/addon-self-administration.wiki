@@ -55,6 +55,8 @@ This must be on client side and should not point directly to the osiam registrat
 The URL must end with either a '?' or a '&' character. This depends on whether you already have some parameters or not.
 If you don't have any url parameters add the '?' character otherwise the '&' character.
 
+The registration link will be generated and set by the add-on webapp and link to itself.
+
 Here some examples:
  * http://localhost:1234/client/action?
  * http://localhost:1234/client/action?someParameter=value&
