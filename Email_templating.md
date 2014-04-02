@@ -14,11 +14,11 @@ The template file retrieving will be explained by the example of the registratio
 
 If you like to change also the other three email templates, you have to create files with the same concept mentioned above, but with the specific file name:
 
- * **changeemail.html** and **changeemail-*.html**
- * **changeemailinfo.html** and **changeemailinfo-*.html**
- * **lostpassword.html** and **lostpassword-*.html**
+ * **changeemail.html** and **changeemail-*.html** (* locale e.g. de)
+ * **changeemailinfo.html** and **changeemailinfo-*.html** (* locale e.g. de)
+ * **lostpassword.html** and **lostpassword-*.html** (* locale e.g. de)
 
-You have to copy all your template files with the folder: ```addon-self-administration/template/mail``` which you have to add to /etc/osiam or your the osiam-self-administration.properties file. You have to configure your container like mentioned above, we recommend to take the /etc/osiam folder.
+You have to copy all your template files with the folder: ```addon-self-administration/template/mail``` to /etc/osiam (or the folder you choose). You have to configure your container like mentioned above, we recommend to take the /etc/osiam folder and added to 'shared.loader' in catalina.properties of the tomcat.
 
 ## Template engine
 Thymeleaf provides a wide range of functionality, which is explained in the [documentation](http://www.thymeleaf.org/doc/html/Using-Thymeleaf.html). So we just explain a few things, so you can handle your own templates.
@@ -30,10 +30,11 @@ To show you an example, we will have a look at the [userinfos template file](htt
 
 You have access to all attributes of the user which have a getter and also with an infinity depth of object graph (e.g. (java)user.getName().getFormatted() >> (thymeleaf)user.name.formatted). In the above example, the complex name object attribute of the SCIM user will be null checked and also the formatted attribute of the name with [elvis operator](http://www.thymeleaf.org/doc/html/Using-Thymeleaf.html#default-expressions-elvis-operator)
 
-Actually we provide access in the template to the SCIM user, so all attributes of the user could be used to extract in your own template. You also could access the specific [link](https://github.com/osiam/addon-self-administration/wiki#wiki-explanation) for the email e.g. osiam.mail.register.linkprefix which you can set in the osiam-registration.properties. Just add this thymeleaf magic in your template file:
+We provide access in the template to the SCIM user, so all attributes of the user could be used to extract in your own template. You also could access the specific links in the email which you can set in the osiam-self-administration.properties. Just add this thymeleaf magic in your template file:
 
 `<a th:href="@{${registerlink}}" th:text="@{${registerlink}}"></a>`
+-> The registerlink will be generated and set by the add-on and link to itself (/registration/activation...)
 
-For the other mechanisms and their emails, you have access to the following links:
+For the other mechanisms and their emails, you have access to the following links, which you can [set in the properties file](https://github.com/osiam/addon-self-administration/wiki/Configuration#orgosiammaillinkprefix).
 * [activatelink](https://github.com/osiam/addon-self-administration/blob/master/src/main/resources/addon-self-administration/template/mail/changeemail-default.html): Change email
 * [lostpasswordlink](https://github.com/osiam/addon-self-administration/blob/master/src/main/resources/addon-self-administration/template/mail/lostpassword-default-de.html): Password lost
