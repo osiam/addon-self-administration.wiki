@@ -17,8 +17,10 @@
     
 ## Database setup
 
-For the registration you need to add some extension fields into the database otherwise it will not work.
+**PRECONDITION**
+You need to import the sql script into your postgres database which you will find in the OSIAM resource server project!
 
+For the registration you need to add some extension fields into the database otherwise it will not work.
 The extension is configured with it's own namespace and will not conflict user defined extensions.
 
 Start the database commandline:
@@ -33,7 +35,7 @@ while being in the directory where you unpacked the sources.
 
 ## Configuring OSIAM
 
-For the registration module OSIAM needs some configuration values. Create the file
+This add-on needs some configuration values. Create the file
 
 `/etc/osiam/osiam-self-administration.properties`
 
@@ -46,7 +48,7 @@ with content based on this [example](https://github.com/osiam/addon-self-adminis
 The sender address from where the emails will be send to the user.
 
 ####org.osiam.mail.*.linkprefix####
-(*register, *changeemail, *lostpassword)
+(*changeemail, *lostpassword)
 
 The controller action URL on the client side where the link will point to.
 This must be on client side and should not point directly to the osiam registration module due to security issues.
@@ -58,28 +60,28 @@ Here some examples:
  * http://localhost:1234/client/action?someParameter=value&
 
 ####org.osiam.html.*.url
-(*register, *changeemail, *lostpassword)
+(*changeemail, *lostpassword)
 
 The controller action URL on the client side where the call arrives, submitted by the HTML from.
 This must be a URL on client side and should not point directly to the osiam registration module due to security issues.
 
 ####org.osiam.scim.extension.urn
 
-The urn which should used e.g. urn:scim:schemas:osiam:1.0:Registration
+The urn which should used e.g. urn:scim:schemas:osiam:2.0:Registration
 
 ####org.osiam.scim.extension.field.*
 
 The name of the extension field for the specific field.
-* *activationtoken
-* *onetimepassword
-* *emailconfirmtoken
+* *activationtoken: The token field for the registration activation
+* *onetimepassword: The field which will save the onetimepassword, if the user will change his password
+* *emailconfirmtoken: The field which will be used to save the token, to confirm the email change request
 * *tempemail: This extension field used for temporally save the new email until this email is confirmed
 
-####org.osiam.mail.server.*
+####org.osiam.mail.server.* (with examples, mostly self explained
 * *.smtp.port=25
 * *.host.name=http://www.example.org
-* *.username
-* *.password
+* *.username=username
+* *.password=password
 * *.smtp.starttls.enable=true
 * *.smtp.auth=true
 * *.transport.protocol=smtp
@@ -87,18 +89,17 @@ The name of the extension field for the specific field.
 ####org.osiam.auth.client.id
 
 The id of the self administration client.
-
-For the standard example installation it will 'example-client'
+For the standard example installation it is 'example-client'
 
 ####org.osiam.auth.client.secret
 
 The secret of the self administration client:
-
-For the standard example installation it will 'secret'
+For the standard example installation it is 'secret'
 
 ####org.osiam.auth.client.scope
 
 The needed scopes of the self administration client:
-
 For the standard example installation you can put in 'GET,POST,PUT,PATCH,DELETE'
+-> Actually the scopes are just granulated as the known HTTP-Methods and 
+More information on scopes which are configured in the OSIAM server, please click [here](https://github.com/osiam/server/wiki/api_documentation#scopes)
 
