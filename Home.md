@@ -11,9 +11,9 @@ This add-on for the [OSIAM server](https://github.com/osiam/server/wiki) contain
 
 # The three self administration mechanisms
 
-* [User Registration](https://github.com/osiam/addon-self-administration/wiki/User_registration)
+* [User registration](https://github.com/osiam/addon-self-administration/wiki/User_registration)
 * [Password change](https://github.com/osiam/addon-self-administration/wiki/Password_change)
-* [change of primary email adress](https://github.com/osiam/addon-self-administration/wiki/email_change)
+* [Email change](https://github.com/osiam/addon-self-administration/wiki/email_change)
 
 
 
