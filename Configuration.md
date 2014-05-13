@@ -39,7 +39,7 @@ This add-on needs some configuration values. Create the file
 
 `/etc/osiam/osiam-self-administration.properties`
 
-with content based on this [example](https://github.com/osiam/addon-self-administration/blob/master/example/osiam-self-administration.properties)
+with content based on this [example](https://github.com/osiam/addon-self-administration/blob/master/src/main/deploy/osiam-self-administration.properties)
 
 ### Configuration values
 
