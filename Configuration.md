@@ -43,6 +43,14 @@ with content based on this [example](https://github.com/osiam/addon-self-adminis
 
 ### Configuration values
 
+###org.osiam.auth-server.home
+
+The home location of the auth server e.g. http://localhost:8080/osiam-auth-server
+
+### org.osiam.resource-server.home
+
+The home location of the resource server e.g. http://localhost:8080/osiam-resource-server
+
 ####org.osiam.mail.from
 
 The sender address from where the emails will be send to the user.
