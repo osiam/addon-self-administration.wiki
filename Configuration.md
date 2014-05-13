@@ -37,9 +37,9 @@ while being in the directory where you unpacked the sources.
 
 This add-on needs some configuration values. Create the file
 
-`/etc/osiam/osiam-self-administration.properties`
+`/etc/osiam/addon-self-administration.properties`
 
-with content based on this [example](https://github.com/osiam/addon-self-administration/blob/master/src/main/deploy/osiam-self-administration.properties)
+with content based on this [example](https://github.com/osiam/addon-self-administration/blob/master/src/main/deploy/addon-self-administration.properties)
 
 ### Configuration values
 
