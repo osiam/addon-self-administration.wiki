@@ -16,5 +16,6 @@ This add-on for the [OSIAM server](https://github.com/osiam/server/wiki) contain
 * [Email change](https://github.com/osiam/addon-self-administration/wiki/email_change)
 
 
+## [Long Time Service Versions](https://github.com/osiam/addon-self-administration/wiki/LTS)
 
 
