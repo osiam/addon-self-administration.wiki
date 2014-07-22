@@ -219,14 +219,14 @@ This page will be called if an internal error happens. If your Log Level is INFO
 In normal cases you don't have to change this html page. It is used from the registration.html to create all default and extension input fields dynamically.
 
 # Callback plugin
-A callback provides  the possibility to extend the registration process. You can:
-* add your own pre-registration steps  
+The callback mechanism provides the possibility to extend the registration process. You can:
+* add your own pre-registration check  
 * add your own post-registration steps
 
-### Implement Callback plugin
+### Implement a Callback plugin
 If you'd like to implement your own plugin, you have to create a little java-project. In there you have to define a class that implements the CallbackPlugin interface. We provided a little Plugin-Example-Project that you can find [here](https://github.com/osiam/addon-self-administration/tree/master/plugin-example-impl).
 
-### Provide and enable Callback plugin
+### Provide and enable the Callback plugin
 To enable your plugin you have to configure some properties in _addon-self-administration.properties_ 
 
 ```
