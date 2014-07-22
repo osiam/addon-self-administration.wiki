@@ -224,7 +224,7 @@ The callback mechanism provides the possibility to extend the registration proce
 * add your own post-registration steps
 
 ### Implement a Callback plugin
-If you'd like to implement your own plugin, you have to create a little java-project. In there you have to define a class that implements the CallbackPlugin interface. We provided a little Plugin-Example-Project that you can find [here](https://github.com/osiam/addon-self-administration/tree/master/plugin-example-impl).
+If you'd like to implement your own plugin, you have to create a little java-project and package it as a jar file. The plugin needs to provide a class that implements the CallbackPlugin interface. We provided a little Plugin-Example-Project that you can find [here](https://github.com/osiam/addon-self-administration/tree/master/plugin-example-impl).
 
 ### Provide and enable the Callback plugin
 To enable your plugin you have to configure some properties in _addon-self-administration.properties_ 
