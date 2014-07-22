@@ -7,6 +7,7 @@
     - [org.osiam.html.form.fields](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformfields)
     - [org.osiam.html.form.extensions](https://github.com/osiam/addon-self-administration/wiki/User_registration#orgosiamhtmlformextensions)
 - [Default Files](https://github.com/osiam/addon-self-administration/wiki/User_registration#default-files)
+- [Callback plugin](https://github.com/osiam/addon-self-administration/wiki/User_registration#callback-plugin)
 
 # User registration
 The registration will be done via a double opt in mechanism.
@@ -216,3 +217,20 @@ This page will be called if an internal error happens. If your Log Level is INFO
 **addon-self-administration/templates/web/htmlfields.html**
 
 In normal cases you don't have to change this html page. It is used from the registration.html to create all default and extension input fields dynamically.
+
+# Callback plugin
+A callback plugin gave you the possibility to hang on the registration process. You can:
+* handle pre-registration  
+* handle post-registration
+
+### Implements Callback plugin
+If you want to implements your own plugin, you must create a little java-project. In there you must define a class that implements the CallbackPlugin. We provided a little Plugin-Example-Project that you can find [here](https://github.com/osiam/addon-self-administration/tree/master/plugin-example-impl).
+
+### Provide and enable Callback plugin
+If you want to provide and enable the plugin you must configure some properties in _addon-self-administration.properties_ 
+
+```
+org.osiam.addon-self-administration.plugin.enabled=true #to enable the pluign
+org.osiam.addon-self-administration.plugin.jar.path=<path_to_char> #The absolute path to the jar-file
+org.osiam.addon-self-administration.plugin.classname=<full_qualified_class_name> #The full qualified class name
+```
