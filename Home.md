@@ -9,12 +9,12 @@ This add-on for the [OSIAM server](https://github.com/osiam/server/wiki) contain
 * [Email templating](https://github.com/osiam/addon-self-administration/wiki/Email_templating)
 * [Integration](https://github.com/osiam/addon-self-administration/wiki/Integration)
 
-# The three self administration mechanisms
+# The self administration mechanisms
 
 * [User registration](https://github.com/osiam/addon-self-administration/wiki/User_registration)
 * [Password change](https://github.com/osiam/addon-self-administration/wiki/Password_change)
 * [Email change](https://github.com/osiam/addon-self-administration/wiki/email_change)
-
+* [User deletion](https://github.com/osiam/addon-self-administration/wiki/user_deletion)
 
 ## [Long Time Service Versions](https://github.com/osiam/addon-self-administration/wiki/LTS)
 
