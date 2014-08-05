@@ -4,8 +4,7 @@
 <tr>
 <td>Path
 </td>
-<td>
-addon-self-administration/deactivation/
+<td><i>addon-self-administration/deactivation/</i>
 </td>
 </tr>
 </table>
