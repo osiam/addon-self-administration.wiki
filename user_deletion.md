@@ -17,6 +17,4 @@
 <h2>Description</h2>
 <h2>cURL example</h2>
 <pre>
-curl -X POST -H "Accept: application/json" -H "Authorization: Bearer &lt;Access_Token&gt;" http://osiam-test.lan.tarent.de:8080/addon-self-administration/deletion/&lt;User_Id&gt;
-
-</pre>
+curl -X POST -H "Accept: application/json" -H "Authorization: Bearer &lt;Access_Token&gt;" http://osiam-test.lan.tarent.de:8080/addon-self-administration/deletion/&lt;User_Id&gt;</pre>
