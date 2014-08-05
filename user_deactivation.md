@@ -14,3 +14,6 @@
 <td><i>user id</i></td>
 </tr>
 </table>
+<h2>Description</h2>
+<h2>cUrl example</h2>
+ curl -X POST -H "Accept: application/json" -H "Authorization: Bearer <Access_Token>" http://osiam-test.lan.tarent.de:8080/addon-self-administration/deactivation/<User_Id>
