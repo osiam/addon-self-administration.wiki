@@ -15,6 +15,7 @@ This add-on for the [OSIAM server](https://github.com/osiam/server/wiki) contain
 * [Password change](https://github.com/osiam/addon-self-administration/wiki/Password_change)
 * [Email change](https://github.com/osiam/addon-self-administration/wiki/email_change)
 * [User deletion](https://github.com/osiam/addon-self-administration/wiki/user_deletion)
+* [User deactivation](https://github.com/osiam/addon-self-administration/wiki/user_deactivation)
 
 ## [Long Time Service Versions](https://github.com/osiam/addon-self-administration/wiki/LTS)
 
