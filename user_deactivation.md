@@ -27,5 +27,5 @@ On action the API shall:
 <p>A user can't register with same user data then the deactivated user.</p>
 
 
-<h2>cUrl example</h2>
+<h2>cURL example</h2>
 <pre>curl -X POST -H "Accept: application/json" -H "Authorization: Bearer &lt;Access_Token&gt;" http://osiam-test.lan.tarent.de:8080/addon-self-administration/deactivation/&lt;User_Id&gt;</pre>
