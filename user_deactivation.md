@@ -16,7 +16,12 @@
 </table>
 <h2>Description</h2>
 <p>
-This API set the <i>active</i> attribute from <i>scim_user</i> to false and send a confirmation email to the primary ore first email address.
+On action the API shall:
+<ul>
+<li>set the <i>active</i> attribute from <i>scim_user</i> to false</li>
+<li>send a confirmation email to the primary ore first email address</li>
+<li>revoke active access tokens from user</li>
+</ul>
 </p>
 <h2>cUrl example</h2>
 <pre>curl -X POST -H "Accept: application/json" -H "Authorization: Bearer &lt;Access_Token&gt;" http://osiam-test.lan.tarent.de:8080/addon-self-administration/deactivation/&lt;User_Id&gt;</pre>
