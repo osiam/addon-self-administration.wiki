@@ -23,6 +23,9 @@ On action the API shall:
 <li>revoke active access tokens from user</li>
 </ul>
 </p>
+<p>
+A user can register with same user data then the deleted user.
+</p>
 
 <h2>cURL example</h2>
 <pre>
