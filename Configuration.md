@@ -43,7 +43,7 @@ This add-on needs some configuration values. Create the file
 
 `/etc/osiam/addon-self-administration.properties`
 
-with content based on this [example](https://github.com/osiam/addon-self-administration/blob/master/self-administration/src/main/deploy/addon-self-administration.properties)
+with content based on this [example](https://github.com/osiam/addon-self-administration/blob/master/src/main/deploy/addon-self-administration.properties)
 
 ### Configuration values
 
