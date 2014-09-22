@@ -20,8 +20,8 @@
 **PRECONDITION**
 You need to import the sql script into your postgres database which you will find in the OSIAM resource server project!
 
-For the registration you need to add some extension fields into the database otherwise it will not work.
-The extension is configured with it's own namespace and will not conflict user defined extensions.
+For the self-administration you need to add some extension fields into the database otherwise it will not work.
+The extension is configured with it's own namespace and will not conflict user defined extensions (init_data.sql). You need also to add a specific client for self-administration in the auth-servers database (example_data.sql).
 
 Start the database commandline:
 
