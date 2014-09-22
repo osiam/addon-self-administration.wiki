@@ -27,11 +27,15 @@ Start the database commandline:
 
 `$ sudo -u postgres psql`
 
-Now insert it as user osiam by calling
+Now insert it as user osiam while being in the directory where you unpacked the sources by calling
 
-`$ psql -f ./sql/registration_extension.sql -U osiam`
+`$ psql -f ./sql/init_data.sql -U osiam`
 
-while being in the directory where you unpacked the sources.
+and
+
+`$ psql -f ./sql/example_data.sql -U osiam`
+
+but update the example_data.sql before you import it and sync the data with the addon-self-administration.properties!
 
 ## Configuring OSIAM
 
